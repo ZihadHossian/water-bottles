@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "name": "AquaPure Bottle",
+        "material": "Stainless Steel",
+        "capacity_ml": 750,
+        "color": "Silver",
+        "price_usd": 15.99,
+        "suitable_for_hot": true,
+        "suitable_for_cold": true,
+        "image": "https://aquapure-bahamas.com/cdn/shop/products/1LTR.jpg?v=1394232073"
+    },
+    {
+        "id": 2,
+        "name": "EcoFresh Bottle",
+        "material": "Glass",
+        "capacity_ml": 1000,
+        "color": "Transparent",
+        "price_usd": 12.50,
+        "suitable_for_hot": false,
+        "suitable_for_cold": true,
+        "image": "https://www.qualitylogoproducts.com/custom-waterbottles/eco-fresh-bottle-20oz-hq-98255.jpg"
+    },
+    {
+        "id": 3,
+        "name": "HydroMate Sport",
+        "material": "Plastic (BPA Free)",
+        "capacity_ml": 500,
+        "color": "Blue",
+        "price_usd": 8.25,
+        "suitable_for_hot": false,
+        "suitable_for_cold": true,
+        "image": "https://toyloft.in/cdn/shop/files/HydroMate_2_6d729189-01be-478f-aad2-83e3e35b8985.jpg?v=1748247451"
+    },
+    {
+        "id": 4,
+        "name": "ThermoSip Flask",
+        "material": "Stainless Steel",
+        "capacity_ml": 1000,
+        "color": "Black",
+        "price_usd": 22.00,
+        "suitable_for_hot": true,
+        "suitable_for_cold": true,
+        "image": "https://m.media-amazon.com/images/I/7111W8RAznL.jpg"
+    },
+    {
+        "id": 5,
+        "name": "FlexiHydrate",
+        "material": "Silicone",
+        "capacity_ml": 600,
+        "color": "Green",
+        "price_usd": 9.75,
+        "suitable_for_hot": false,
+        "suitable_for_cold": true,
+        "image": "https://i.pinimg.com/236x/9b/2c/e9/9b2ce9feb7ec76b818b6867d17590e2f.jpg?nii=t"
+    }
+]
